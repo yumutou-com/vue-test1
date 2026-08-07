@@ -8,14 +8,15 @@ const createId = () => {
   return `${Date.now()}-${Math.random().toString(16).slice(2)}`
 }
 const initData = [
-    {id: createId(), name: '张三', email: '123@qq.com', role: 'admin', status: 1},
-    {id: createId(), name: '李四', email: '543@qq.com', role: 'sei', status: 0},
-    {id: createId(), name: '王五', email: '775@qq.com', role: 'normal', status: 1},
+    {id: createId(), name: '张三', email: '123@qq.com', role: 'admin', status: 1, date: '2026-08-01'},
+    {id: createId(), name: '李四', email: '543@qq.com', role: 'sei', status: 0, date: '2026-08-02'},
+    {id: createId(), name: '王五', email: '775@qq.com', role: 'normal', status: 1, date: '2026-08-03'},
 ]
 const columns = [
     {id: 'name', label: '姓名', width: 100},
     {id: 'email', label: '邮箱', width: 100},
     {id: 'role', label: '角色', width: 100},
+    {id: 'date', label: '注册时间', width: 185},
 ]
 const initValue = ref({});
 const dataSource = ref(initData);
